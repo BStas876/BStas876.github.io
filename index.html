@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Portfolio Website</title>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <a href="#" class="logo">Bilal</a>
+    <nav>
+      <a href="#" class="active">Home</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- NAV BEHAVIOR SCRIPT -->
+  <script>
+    const nav = document.querySelector("header nav");
+    window.addEventListener("scroll", () => {
+      const currentScroll = window.pageYOffset;
+      if (currentScroll > 50) {
+        nav.style.display = "none"; // hide nav when scrolling down
+      } else {
+        nav.style.display = "flex"; // show nav at top
+      }
+    });
+  </script>
+
+  <!-- HOME SECTION -->
+  <section class="home">
+    <div class="home-img">
+      <img src="main.jpeg" alt="Bilal" width="300" height="400">
+    </div>
+    <div class="home-content">
+      <h1>Hi, I'm <span>Bilal</span></h1>
+      <h3 class="typing-text">Computer Science Student</h3>
+      <p>Welcome to my portfolio website. Feel free to connect.</p>
+      <p><strong>What I'm into:</strong></p>
+      <ul>
+        <li>Web apps</li>
+        <li>Data Science</li>
+        <li>UI</li>
+        <li>Information technology</li>
+      </ul>
+      <h4>Fun fact: I enjoy cooking, hiking and snowboarding.</h4>
+    </div>
+  </section>
+
+  <!-- EDUCATION SECTION -->
+  <section id="education" class="education">
+    <h2>Education</h2>
+    <div class="edu-item">
+      <h3>B.S. Computer Science</h3>
+      <p>Queens College, CUNY | 2022 - Present</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience" class="experience">
+    <h2>Experience</h2>
+
+    <div class="exp-item">
+      <h3>Quality Assurance Tester</h3>
+      <p>Ubiq Insider Program | Nov 2024 - Jan 2025</p>
+      <ul>
+        <li>Tested a spatial media application, identifying 10 bugs and issues.</li>
+        <li>Provided UI/UX feedback and collaborated on troubleshooting to improve app functionality.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item">
+      <h3>Scholar</h3>
+      <p>Mentor Me Collective x Grow with Google | Aug 2024 - Nov 2024</p>
+      <ul>
+        <li>Completed Google IT Support Certificate covering networking, system administration, and IT security.</li>
+        <li>Gained hands-on experience with Linux Command Line, Windows Powershell, and troubleshooting techniques.</li>
+        <li>Collaborated with cohort members to enhance understanding and application of IT concepts.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT / FOOTER -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <div class="social-icons">
+      <a href="https://www.linkedin.com/in/bilal-farooq-b265b0316/">
+        <i class="fa-brands fa-linkedin"></i>
+      </a>
+      <a href="https://github.com/BStas876">
+        <i class="fa-brands fa-github"></i>
+      </a>
+    </div>
+    <a 
+      href="https://drive.google.com/file/d/1voBl38ZpbvNA4hMKpsd8oZl-Hj_kZFny/view?usp=sharing" 
+      target="_blank" 
+      class="btn">Hire me</a>
+  </section>
+</body>
+</html>
